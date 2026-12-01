@@ -10,6 +10,7 @@
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0213-house-robber-ii) |
+| [0695-max-area-of-island](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0695-max-area-of-island) |
 | [0801-minimum-swaps-to-make-sequences-increasing](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0801-minimum-swaps-to-make-sequences-increasing) |
 | [0997-find-the-town-judge](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0997-find-the-town-judge) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/1547-minimum-cost-to-cut-a-stick) |
@@ -72,6 +73,7 @@
 |  |
 | ------- |
 | [0337-house-robber-iii](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0337-house-robber-iii) |
+| [0695-max-area-of-island](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0695-max-area-of-island) |
 ## Binary Tree
 |  |
 | ------- |
@@ -80,4 +82,16 @@
 |  |
 | ------- |
 | [0337-house-robber-iii](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0337-house-robber-iii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0695-max-area-of-island](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0695-max-area-of-island) |
+## Union-Find
+|  |
+| ------- |
+| [0695-max-area-of-island](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0695-max-area-of-island) |
+## Matrix
+|  |
+| ------- |
+| [0695-max-area-of-island](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0695-max-area-of-island) |
 <!---LeetCode Topics End-->
