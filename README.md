@@ -9,6 +9,7 @@
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0213-house-robber-ii) |
 | [0695-max-area-of-island](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0733-flood-fill) |
@@ -73,6 +74,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0200-number-of-islands) |
 | [0337-house-robber-iii](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0337-house-robber-iii) |
 | [0695-max-area-of-island](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0733-flood-fill) |
@@ -87,15 +89,18 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0733-flood-fill) |
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0695-max-area-of-island) |
 ## Matrix
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0733-flood-fill) |
 <!---LeetCode Topics End-->
