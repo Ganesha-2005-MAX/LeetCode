@@ -18,6 +18,7 @@
 | [0994-rotting-oranges](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0997-find-the-town-judge) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/1547-minimum-cost-to-cut-a-stick) |
+| [1626-best-team-with-no-conflicts](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/1626-best-team-with-no-conflicts) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Dynamic Programming
 |  |
@@ -32,10 +33,12 @@
 | [0801-minimum-swaps-to-make-sequences-increasing](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0801-minimum-swaps-to-make-sequences-increasing) |
 | [0983-minimum-cost-for-tickets](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0983-minimum-cost-for-tickets) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/1547-minimum-cost-to-cut-a-stick) |
+| [1626-best-team-with-no-conflicts](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/1626-best-team-with-no-conflicts) |
 ## Sorting
 |  |
 | ------- |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/1547-minimum-cost-to-cut-a-stick) |
+| [1626-best-team-with-no-conflicts](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/1626-best-team-with-no-conflicts) |
 ## Greedy
 |  |
 | ------- |
@@ -108,4 +111,8 @@
 | [0695-max-area-of-island](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0994-rotting-oranges) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [1626-best-team-with-no-conflicts](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/1626-best-team-with-no-conflicts) |
 <!---LeetCode Topics End-->
