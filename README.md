@@ -12,6 +12,7 @@
 | [0200-number-of-islands](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0300-longest-increasing-subsequence) |
+| [0542-01-matrix](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0733-flood-fill) |
 | [0801-minimum-swaps-to-make-sequences-increasing](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0801-minimum-swaps-to-make-sequences-increasing) |
@@ -33,6 +34,7 @@
 | [0213-house-robber-ii](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0300-longest-increasing-subsequence) |
 | [0337-house-robber-iii](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0337-house-robber-iii) |
+| [0542-01-matrix](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0542-01-matrix) |
 | [0801-minimum-swaps-to-make-sequences-increasing](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0801-minimum-swaps-to-make-sequences-increasing) |
 | [0983-minimum-cost-for-tickets](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0983-minimum-cost-for-tickets) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/1547-minimum-cost-to-cut-a-stick) |
@@ -100,6 +102,7 @@
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0994-rotting-oranges) |
@@ -112,6 +115,7 @@
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0994-rotting-oranges) |
