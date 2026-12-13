@@ -38,6 +38,7 @@
 | [0542-01-matrix](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0542-01-matrix) |
 | [0801-minimum-swaps-to-make-sequences-increasing](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0801-minimum-swaps-to-make-sequences-increasing) |
 | [0983-minimum-cost-for-tickets](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0983-minimum-cost-for-tickets) |
+| [1143-longest-common-subsequence](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/1143-longest-common-subsequence) |
 | [1162-as-far-from-land-as-possible](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/1162-as-far-from-land-as-possible) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1626-best-team-with-no-conflicts](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/1626-best-team-with-no-conflicts) |
@@ -66,6 +67,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0097-interleaving-string](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0097-interleaving-string) |
+| [1143-longest-common-subsequence](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/1143-longest-common-subsequence) |
 | [4102-count-valid-substrings-i](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/4102-count-valid-substrings-i) |
 ## Enumeration
 |  |
@@ -132,4 +134,8 @@
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0300-longest-increasing-subsequence) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
