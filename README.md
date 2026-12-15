@@ -138,4 +138,12 @@
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/1143-longest-common-subsequence) |
+## Linked List
+|  |
+| ------- |
+| [2181-merge-nodes-in-between-zeros](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/2181-merge-nodes-in-between-zeros) |
+## Simulation
+|  |
+| ------- |
+| [2181-merge-nodes-in-between-zeros](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/2181-merge-nodes-in-between-zeros) |
 <!---LeetCode Topics End-->
