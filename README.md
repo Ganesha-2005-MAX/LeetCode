@@ -23,6 +23,7 @@
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1626-best-team-with-no-conflicts](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/1626-best-team-with-no-conflicts) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [2778-sum-of-squares-of-special-elements](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -72,6 +73,7 @@
 ## Enumeration
 |  |
 | ------- |
+| [2778-sum-of-squares-of-special-elements](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [4102-count-valid-substrings-i](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/4102-count-valid-substrings-i) |
 ## Graph Theory
 |  |
