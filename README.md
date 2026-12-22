@@ -24,6 +24,7 @@
 | [1626-best-team-with-no-conflicts](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/1626-best-team-with-no-conflicts) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/2778-sum-of-squares-of-special-elements) |
+| [3921-score-validator](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/3921-score-validator) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -69,6 +70,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0097-interleaving-string](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0097-interleaving-string) |
 | [1143-longest-common-subsequence](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/1143-longest-common-subsequence) |
+| [3921-score-validator](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/3921-score-validator) |
 | [4102-count-valid-substrings-i](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/4102-count-valid-substrings-i) |
 ## Enumeration
 |  |
@@ -148,4 +150,5 @@
 |  |
 | ------- |
 | [2181-merge-nodes-in-between-zeros](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/2181-merge-nodes-in-between-zeros) |
+| [3921-score-validator](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/3921-score-validator) |
 <!---LeetCode Topics End-->
