@@ -32,6 +32,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0131-palindrome-partitioning](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0131-palindrome-partitioning) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0213-house-robber-ii) |
@@ -69,6 +70,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0097-interleaving-string](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0097-interleaving-string) |
+| [0131-palindrome-partitioning](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0131-palindrome-partitioning) |
 | [1143-longest-common-subsequence](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/1143-longest-common-subsequence) |
 | [3921-score-validator](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/3921-score-validator) |
 | [4102-count-valid-substrings-i](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/4102-count-valid-substrings-i) |
@@ -151,4 +153,8 @@
 | ------- |
 | [2181-merge-nodes-in-between-zeros](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/2181-merge-nodes-in-between-zeros) |
 | [3921-score-validator](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/3921-score-validator) |
+## Backtracking
+|  |
+| ------- |
+| [0131-palindrome-partitioning](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0131-palindrome-partitioning) |
 <!---LeetCode Topics End-->
