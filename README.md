@@ -7,6 +7,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0139-word-break](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0139-word-break) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0200-number-of-islands) |
@@ -33,6 +34,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0131-palindrome-partitioning](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0131-palindrome-partitioning) |
+| [0139-word-break](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0139-word-break) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0213-house-robber-ii) |
@@ -58,6 +60,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0139-word-break](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0139-word-break) |
 | [0997-find-the-town-judge](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0997-find-the-town-judge) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Sliding Window
@@ -71,6 +74,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0097-interleaving-string](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0097-interleaving-string) |
 | [0131-palindrome-partitioning](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0131-palindrome-partitioning) |
+| [0139-word-break](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0139-word-break) |
 | [1143-longest-common-subsequence](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/1143-longest-common-subsequence) |
 | [3921-score-validator](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/3921-score-validator) |
 | [4102-count-valid-substrings-i](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/4102-count-valid-substrings-i) |
@@ -157,4 +161,16 @@
 |  |
 | ------- |
 | [0131-palindrome-partitioning](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0131-palindrome-partitioning) |
+## Trie
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0139-word-break) |
+## Memoization
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Ganesha-2005-MAX/LeetCode/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
